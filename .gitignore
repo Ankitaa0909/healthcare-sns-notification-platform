@@ -1,0 +1,60 @@
+# Python
+
+**pycache**/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual Environment
+
+venv/
+env/
+.venv/
+
+# AWS Credentials
+
+.aws/
+credentials
+config
+
+# Environment Variables
+
+.env
+.env.*
+
+# Logs
+
+*.log
+
+# IDE Files
+
+.vscode/
+.idea/
+
+# OS Files
+
+.DS_Store
+Thumbs.db
+
+# Terraform (if added later)
+
+.terraform/
+*.tfstate
+*.tfstate.backup
+
+# CloudFormation Outputs
+
+outputs.json
+
+# Secrets
+
+secrets.yaml
+secrets.yml
+secret.json
+*.pem
+*.key
+
+# Temporary Files
+
+tmp/
+temp/

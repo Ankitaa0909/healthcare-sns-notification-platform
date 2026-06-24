@@ -1,0 +1,14 @@
+AWSTemplateFormatVersion: '2010-09-09'
+
+Resources:
+
+HealthcareVPC:
+Type: AWS::EC2::VPC
+Properties:
+CidrBlock: 10.0.0.0/16
+
+PublicSubnet:
+Type: AWS::EC2::Subnet
+Properties:
+VpcId: !Ref HealthcareVPC
+CidrBlock: 10.0.1.0/24
